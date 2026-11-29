@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <!-- Pixel-fitted for 16 px (title bar, small lists). -->
+  <path fill="#E4412C" d="M9 6 L7 4 L3 4 L0 7 L0 11 L3 14 L7 14 L9 12 L7 11 L4 11 L3 10 L3 8 L4 7 L7 7 Z"/>
+  <path fill="#B8301F" d="M0 11 L3 14 L7 14 L9 12 L8 11.5 L7 13 L3 13 L1 11 Z"/>
+  <rect x="12" y="0" width="2" height="8" fill="#B9844A"/>
+  <path fill="#F2C14E" d="M11 10 L15 10 L16 16 L10 16 Z"/>
+  <rect x="13" y="11" width="1" height="5" fill="#C9952A"/>
+  <rect x="10" y="8" width="6" height="2" fill="#3E86AD"/>
+</svg>

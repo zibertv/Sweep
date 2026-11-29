@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>SweepGui</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <!-- Icon Explorer and the taskbar use for the .exe. Rebuild it with assets\build-icon.ps1. -->
+    <ApplicationIcon>..\..\assets\sweep.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Same icon for the window's title bar / taskbar button while running. -->
+    <EmbeddedResource Include="..\..\assets\sweep.ico" LogicalName="Sweep.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sweep.Core\Sweep.Core.csproj" />
+  </ItemGroup>
+
+</Project>

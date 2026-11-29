@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Pixel-fitted for 24 px (taskbar at 100% scaling). Every horizontal/vertical edge is on a whole pixel. No dark outline: it disappears on a dark taskbar. -->
+  <!-- Crumpled C: chunky octagon with 1 px notches -->
+  <path fill="#E4412C" d="M13 8 L11 6 L8 6 L7 7 L6 6 L4 6 L1 9 L1 12 L2 13 L1 14 L1 17 L4 20 L11 20 L13 18 L10 16 L6 16 L5 15 L5 11 L6 10 L10 10 Z"/>
+  <path fill="#B8301F" d="M1 17 L4 20 L11 20 L13 18 L12 17 L11 18 L4 18 L2 16 L1 16 Z"/>
+  <!-- Broom -->
+  <rect x="18" y="1" width="2" height="11" fill="#B9844A"/>
+  <rect x="18" y="1" width="1" height="11" fill="#D19A5C"/>
+  <path fill="#F2C14E" d="M16 13 L22 13 L24 22 L14 22 Z"/>
+  <rect x="17" y="15" width="1" height="7" fill="#C9952A"/>
+  <rect x="19" y="15" width="1" height="7" fill="#C9952A"/>
+  <rect x="21" y="15" width="1" height="7" fill="#C9952A"/>
+  <rect x="16" y="11" width="6" height="2" fill="#3E86AD"/>
+</svg>

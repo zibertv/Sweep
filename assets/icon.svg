@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Sweep: a broom sweeping a crumpled red "C" into a dustpan. -->
+  <defs>
+    <path id="crumpled-c" d="M 170,173 L 166,162 L 156,159 L 145,163 L 136,159 L 126,159 L 120,169 L 107,168 L 101,177 L 97,187 L 101,198 L 96,209 L 106,216 L 113,222 L 115,234 L 127,235 L 136,241 L 145,236 L 156,239 L 161,226 L 173,226 L 155,210 L 149,213 L 143,217 L 137,216 L 132,212 L 123,212 L 125,203 L 121,198 L 120,191 L 124,185 L 131,182 L 137,182 L 143,181 L 148,184 L 152,188 Z"/>
+  </defs>
+  <g stroke="#1E2230" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- Dustpan (mouth facing right) -->
+    <path d="M 14 148 L 4 104" stroke-width="16"/>
+    <path d="M 14 148 L 4 104" stroke="#3F7FB8" stroke-width="8"/>
+    <path d="M 8 132 Q 8 126 16 128 L 108 246 Q 108 250 102 250 L 14 250 Q 8 250 8 244 Z" fill="#5B9BD5"/>
+    <path d="M 20 160 L 80 238 L 20 238 Z" fill="#7FB3E3" stroke="none"/>
+    <path d="M 16 128 L 108 246" stroke="#2C5F8F" stroke-width="5"/>
+
+    <!-- Dust puffs -->
+    <circle cx="52" cy="114" r="8" fill="#C9CED8" stroke-width="4"/>
+    <circle cx="36" cy="96" r="5" fill="#C9CED8" stroke-width="4"/>
+    <circle cx="160" cy="116" r="6" fill="#C9CED8" stroke-width="4"/>
+
+    <!-- Crumpled C, scaled up from the base path (center 140,198 r~41 -> center 112,184 r~57) -->
+    <g transform="translate(-84 -91.2) scale(1.4)">
+      <use href="#crumpled-c" fill="#E4412C" stroke-width="4.3"/>
+      <g fill="none" stroke="#A8281A" stroke-width="2.4">
+        <path d="M 108 180 L 117 189 L 111 199"/>
+        <path d="M 126 225 L 137 229 L 146 222"/>
+        <path d="M 138 166 L 149 172"/>
+      </g>
+    </g>
+
+    <!-- Broom handle, leaning up to the top-right corner, with a hanging hole -->
+    <path d="M 204 160 L 238 12" stroke-width="20"/>
+    <path d="M 204 160 L 238 12" stroke="#A8743F" stroke-width="12"/>
+    <circle cx="236" cy="22" r="2.5" fill="#1E2230" stroke-width="1"/>
+
+    <!-- Broom head -->
+    <path d="M 188 168 L 220 168 L 252 250 L 166 250 Z" fill="#F2C14E"/>
+    <g stroke="#C9952A" stroke-width="3">
+      <path d="M 196 178 L 183 242"/>
+      <path d="M 203 178 L 201 242"/>
+      <path d="M 210 178 L 219 242"/>
+      <path d="M 216 178 L 236 242"/>
+    </g>
+    <rect x="184" y="152" width="40" height="18" rx="4" fill="#2F6F8F"/>
+  </g>
+</svg>

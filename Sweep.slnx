@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sweep.Cli/Sweep.Cli.csproj" />
+    <Project Path="src/Sweep.Core/Sweep.Core.csproj" />
+    <Project Path="src/Sweep.Gui/Sweep.Gui.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Sweep.Core.Tests/Sweep.Core.Tests.csproj" />
+  </Folder>
+</Solution>

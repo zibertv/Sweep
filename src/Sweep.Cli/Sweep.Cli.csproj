@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>sweep</AssemblyName>
+    <ApplicationIcon>..\..\assets\sweep.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sweep.Core\Sweep.Core.csproj" />
+  </ItemGroup>
+
+</Project>
