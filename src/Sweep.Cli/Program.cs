@@ -1,4 +1,5 @@
-﻿using Sweep.Core;
+﻿using Sweep.Cli;
+using Sweep.Core;
 using Sweep.Core.Cleaning;
 using Sweep.Core.Security;
 using Sweep.Core.Tools;
@@ -70,32 +71,15 @@ static int ListTargets()
     return 0;
 }
 
-static int Clean(string[] options, CancellationToken ct)
+static int Clean(string[] args, CancellationToken ct)
 {
-    var apply = false;
-    var all = false;
-    HashSet<string>? only = null;
+    var (options, parseError) = CleanOptions.Parse(args);
+    if (options is null) return Usage(parseError!);
 
-    for (var i = 0; i < options.Length; i++)
-    {
-        switch (options[i])
-        {
-            case "--apply": apply = true; break;
-            case "--all": all = true; break;
-            case "--only" when i + 1 < options.Length:
-                only = options[++i].Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
-                    .ToHashSet(StringComparer.OrdinalIgnoreCase);
-                break;
-            default: return Usage($"Unknown option: {options[i]}");
-        }
-    }
+    var (targets, selectError) = options.SelectTargets(CleanupTargets.All);
+    if (selectError is not null) return Usage(selectError);
 
-    if (only is not null && only.FirstOrDefault(id => CleanupTargets.Find(id) is null) is { } bad)
-        return Usage($"Unknown target: {bad} (see `sweep list`)");
-
-    var targets = CleanupTargets.All
-        .Where(t => only?.Contains(t.Id) ?? (all || t.DefaultSelected))
-        .ToList();
+    var apply = options.Apply;
 
     Console.WriteLine(apply ? "Cleaning...\n" : "Dry run — nothing will be deleted. Add --apply to clean.\n");
 

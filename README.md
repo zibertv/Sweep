@@ -1,5 +1,7 @@
 # Sweep
 
+[![CI](https://github.com/zibertv/Sweep/actions/workflows/ci.yml/badge.svg)](https://github.com/zibertv/Sweep/actions/workflows/ci.yml)
+
 A small, non-intrusive cleanup and security toolbox for Windows. It runs, does its job, and exits. There's no service, tray icon, scheduled task, startup entry, auto-updater, or telemetry.
 
 ## Projects
@@ -9,7 +11,10 @@ A small, non-intrusive cleanup and security toolbox for Windows. It runs, does i
 | `src/Sweep.Core` | Cleanup targets, security checks, and the tool runner |
 | `src/Sweep.Cli` | `sweep.exe`, the command-line front end |
 | `src/Sweep.Gui` | `SweepGui.exe`, a WinForms front end. The **Run** tab is a checklist (clean, security check, Defender, SFC, DISM) that runs whatever you tick in order. **Clean** picks which junk to delete and shows sizes. **Security** shows the status checks. |
-| `tests/Sweep.Core.Tests` | Tests for the deletion safety rules and the process runner |
+| `tests/Sweep.Core.Tests` | Deletion safety rules, security check rules, and the process runner |
+| `tests/Sweep.Cli.Tests` | CLI option parsing and target selection |
+
+Security checks are split into readers (`SecurityChecks`, which uses WMI and the registry) and pure rules (`SecurityRules`, where values go in and a verdict comes out). Only the rules contain decisions, so they're what the tests cover. CI builds and tests every push on a Windows runner.
 
 ## CLI
 
